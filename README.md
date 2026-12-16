@@ -602,3 +602,22 @@ These limitations define the current project scope and identify areas where the 
 Developed as part of the Software Developer Intern technical assessment for Frigga Cloud Labs.
 
 This project reflects my practical experience with full-stack development, REST API design, database modeling, deployment workflow management, debugging, automated testing and responsible AI-assisted development.
+
+---
+
+## Development and Testing Evidence
+
+The following directories contain practical evidence collected throughout the development and testing of DeployFlow.
+
+| Evidence Category | Documentation |
+|---|---|
+| Environment Setup | [View Evidence](docs/development-evidence/01_Environment_Setup) |
+| Backend Development | [View Evidence](docs/development-evidence/02_Backend_Development) |
+| MongoDB Integration | [View Evidence](docs/development-evidence/03_Database_Integration) |
+| Frontend Development | [View Evidence](docs/development-evidence/04_Frontend_Development) |
+| API and Automated Testing | [View Evidence](docs/testing/API_Testing) |
+| End-to-End Workflow Testing | [View Evidence](docs/testing/Workflow_Testing) |
+| Code0 Development Activities | [View Evidence](docs/code0-evidence) |
+| Final Application Screenshots | [View Screenshots](docs/screenshots) |
+
+The evidence documents application implementation, API validation, database connectivity, production approval workflows, deployment status transitions, rollback management, automated testing and independent verification.
